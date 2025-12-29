@@ -1,28 +1,6 @@
-<!-- 追加CSS（存在するだけ＋冬演出用） -->
+<!-- 追加CSS（デザイン補助、存在するだけでもOK） -->
 <style>
-  .snow {
-    position:absolute;
-    top:0;
-    left:0;
-    width:100%;
-    height:100%;
-    pointer-events:none;
-    overflow:hidden;
-  }
-  .snow span {
-    position:absolute;
-    top:-10px;
-    width:6px;
-    height:6px;
-    background:#fff;
-    border-radius:50%;
-    opacity:0.8;
-    animation: snow 8s linear infinite;
-  }
-  @keyframes snow {
-    0% { transform: translateY(0); }
-    100% { transform: translateY(1100px); }
-  }
+  /* 将来CSSを書くための空枠 */
 </style>
 
 <div style="
@@ -35,78 +13,100 @@
   font-family:'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
   color:#111;
   line-height:1.7;
-  position:relative;
   background:
-    radial-gradient(circle at top, #ffffff 0%, transparent 60%),
-    linear-gradient(180deg,#0B1D3A 0%, #1E3C72 55%, #FFFFFF 100%);
+    radial-gradient(circle at top, #eef6ff 0%, transparent 60%),
+    linear-gradient(180deg,#0A2A66 0%, #CDE6FF 55%, #FFFFFF 100%);
 ">
 
-  <!-- 雪 -->
-  <div class="snow">
-    <span style="left:10%;animation-delay:0s;"></span>
-    <span style="left:25%;animation-delay:2s;"></span>
-    <span style="left:40%;animation-delay:4s;"></span>
-    <span style="left:60%;animation-delay:1s;"></span>
-    <span style="left:75%;animation-delay:3s;"></span>
-    <span style="left:90%;animation-delay:5s;"></span>
-  </div>
-
-  <!-- 冬装飾（上） -->
+  <!-- 冬・クリスマス装飾（上） -->
   <div style="text-align:center;margin-bottom:14px;">
     <svg width="320" height="90" viewBox="0 0 320 90">
-      <text x="160" y="55" text-anchor="middle" font-size="42" font-weight="900" fill="#FFFFFF">
-        Winter Campaign
+      <text x="160" y="55" text-anchor="middle" font-size="42" font-weight="900" fill="#E6002D">
+        Merry Christmas
       </text>
-      <text x="160" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#E0E8FF">
-        OFFICIAL EVENT
-      </text>
+      <circle cx="40" cy="45" r="5" fill="#FFFFFF"/>
+      <circle cx="280" cy="45" r="5" fill="#FFFFFF"/>
     </svg>
   </div>
 
   <!-- カード -->
   <div style="
-    background:linear-gradient(135deg,#FFFFFF 0%, #F3F6FF 100%);
-    border-radius:20px;
-    box-shadow:0 20px 60px rgba(0,0,0,0.35);
-    border:2px solid #D6E0FF;
+    background:linear-gradient(135deg,#FFFFFF 0%, #F5FAFF 100%);
+    border-radius:18px;
+    box-shadow:0 18px 50px rgba(0,0,0,0.25);
+    border:2px solid #C70025;
     padding:34px 18px;
     position:relative;
   ">
 
+    <!-- リボン装飾 -->
+    <div style="
+      position:absolute;
+      top:-10px;
+      left:50%;
+      transform:translateX(-50%);
+      width:140px;
+      height:22px;
+      border-top:4px solid #E6002D;
+      border-bottom:4px solid #E6002D;
+    "></div>
+
     <!-- ロゴ -->
     <div style="text-align:center;margin-bottom:22px;">
       <svg width="260" height="72" viewBox="0 0 260 72">
-        <rect x="0" y="8" width="56" height="56" rx="14" fill="#1E3C72"/>
+        <rect x="0" y="8" width="56" height="56" rx="14" fill="#C70025"/>
         <text x="28" y="46" text-anchor="middle" font-size="30" fill="#ffffff" font-weight="900">G</text>
         <text x="74" y="50" font-size="36" fill="#111111" font-weight="900">givers</text>
       </svg>
     </div>
 
-    <!-- タイトル（文章そのまま） -->
-    <h1 style="
-      font-size:36px;
-      margin:0;
-      letter-spacing:0.08em;
-      color:#1E3C72;
-      text-align:center;
-    ">
-      公式プレゼント
-    </h1>
+    <!-- タイトル -->
+    <div style="text-align:center;margin-bottom:12px;">
+      <h1 style="
+        font-size:36px;
+        margin:0;
+        letter-spacing:0.08em;
+        color:#C70025;
+      ">
+        公式プレゼント
+      </h1>
+      <div style="
+        margin-top:6px;
+        font-size:16px;
+        font-weight:700;
+        color:#0A2A66;
+      ">
+        冬のスペシャルキャンペーン
+      </div>
+    </div>
 
     <!-- 説明（文章そのまま） -->
-    <p style="font-size:16px;margin:20px 0;color:#333;text-align:center;">
+    <p style="font-size:16px;margin:18px 0;color:#333;text-align:center;">
       公式LINEを追加すると、キャンペーンに関するご案内をお送りします。
     </p>
 
-    <!-- クリスマスイラスト -->
-    <div style="text-align:center;margin:14px 0 22px 0;">
-      <svg width="200" height="150" viewBox="0 0 200 150">
-        <polygon points="100,10 30,120 170,120" fill="#1E8F4E"/>
-        <polygon points="100,35 45,120 155,120" fill="#27AE60"/>
-        <rect x="85" y="120" width="30" height="20" fill="#8B5A2B"/>
-        <circle cx="100" cy="60" r="6" fill="#FFD700"/>
-        <circle cx="70" cy="90" r="6" fill="#FF3B3B"/>
-        <circle cx="130" cy="90" r="6" fill="#3B82F6"/>
+    <!-- 🎁 クリスマスプレゼントイラスト -->
+    <div style="text-align:center;margin:10px 0 18px 0;">
+      <svg width="200" height="160" viewBox="0 0 200 160">
+        <!-- 箱 -->
+        <rect x="30" y="60" width="140" height="80" rx="12" fill="#C70025"/>
+        <!-- フタ -->
+        <rect x="30" y="40" width="140" height="30" rx="10" fill="#E6002D"/>
+        <!-- 縦リボン -->
+        <rect x="95" y="40" width="10" height="100" fill="#FFD700"/>
+        <!-- 横リボン -->
+        <rect x="30" y="85" width="140" height="10" fill="#FFD700"/>
+        <!-- リボン結び -->
+        <path d="M100 40
+                 C80 10, 40 20, 70 45
+                 C85 55, 95 48, 100 40
+                 C105 48, 115 55, 130 45
+                 C160 20, 120 10, 100 40Z"
+              fill="#FFD700"/>
+        <!-- キラキラ -->
+        <circle cx="50" cy="50" r="3" fill="#FFFFFF"/>
+        <circle cx="150" cy="55" r="3" fill="#FFFFFF"/>
+        <circle cx="120" cy="25" r="2" fill="#FFFFFF"/>
       </svg>
     </div>
 
@@ -118,15 +118,15 @@
         rel="noopener"
         style="
           display:inline-block;
-          background:linear-gradient(135deg,#1E3C72,#0B1D3A);
+          background:linear-gradient(135deg,#E6002D,#9C001F);
           color:#ffffff;
           text-decoration:none;
           font-weight:900;
           font-size:22px;
           padding:22px 50px;
-          border-radius:18px;
-          box-shadow:0 16px 40px rgba(0,0,0,0.35);
-          border:2px solid #E0E8FF;
+          border-radius:16px;
+          box-shadow:0 14px 36px rgba(0,0,0,0.35);
+          border:2px solid #FFD700;
           letter-spacing:0.05em;
         "
       >
@@ -134,7 +134,7 @@
       </a>
     </div>
 
-    <hr style="border:none;border-top:1px solid #D6E0FF;margin:34px 0;">
+    <hr style="border:none;border-top:1px solid #D6E6F5;margin:34px 0;">
 
     <!-- 特商法 -->
     <h3 style="font-size:14px;margin:0 0 6px 0;font-weight:600;color:#222;">
@@ -149,7 +149,7 @@
       </div>
     </div>
 
-    <hr style="border:none;border-top:1px solid #D6E0FF;margin:26px 0;">
+    <hr style="border:none;border-top:1px solid #D6E6F5;margin:26px 0;">
 
     <!-- 個人情報 -->
     <h3 style="font-size:14px;margin:0 0 6px 0;font-weight:600;color:#222;">
@@ -164,12 +164,8 @@
   </div>
 </div>
 
-<!-- 追加JS（軽い演出用・内容不変更） -->
+<!-- 追加JS（JC） -->
 <script>
-  // 雪をランダム生成（見た目のみ）
-  const snow = document.querySelectorAll('.snow span');
-  snow.forEach(s => {
-    s.style.left = Math.random() * 100 + '%';
-    s.style.animationDuration = 6 + Math.random() * 6 + 's';
-  });
+  // 将来JavaScriptを書くための空枠
 </script>
+
